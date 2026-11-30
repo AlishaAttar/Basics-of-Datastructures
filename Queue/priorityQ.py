@@ -7,6 +7,11 @@ class priorityQueue:
     def __init__(self):
         self.front=self.rear=None
     def enqueue(self,newnode):
+        if self.front==None:  #first node to be inserted
+            self.front=newnode
+            return
+        
+
         if self.front.priority>newnode.priority:  #first position
             newnode.next=self.front
             self.front=newnode     
@@ -30,10 +35,10 @@ class priorityQueue:
 #create priority queue
 pq=priorityQueue()
 pq.enqueue(node(100,2))     
-pq.enqueue(node(100,6)) 
-pq.enqueue(node(100,3))     
-pq.enqueue(node(100,1))     
-pq.enqueue(node(100,7)) 
-print(priorityQueue)               
+pq.enqueue(node(500,4))  
+pq.enqueue(node(300,3))     
+pq.enqueue(node(200,1))     
+pq.enqueue(node(60,5)) 
+pq.display()              
 
             
