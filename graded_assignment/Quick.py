@@ -17,7 +17,7 @@ def quick_sort(arr):
     return quick_sort(left) + [pivot] + quick_sort(right)
 
 
-n = int(input("Enter number of elements: "))
+n = int(input("Enter number of elements for the array: "))
 
 arr = []
 
