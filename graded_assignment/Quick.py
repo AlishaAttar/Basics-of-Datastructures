@@ -1,4 +1,3 @@
-
 def quick_sort(arr):
     if len(arr) <= 1:
         return arr
@@ -28,3 +27,4 @@ for i in range(n):
 arr = quick_sort(arr)
 
 print("Sorted Array:", arr)
+
